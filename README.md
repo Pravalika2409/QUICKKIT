@@ -82,3 +82,12 @@ Both tools process inputs locally in the visitor's browser. The CGPA formula is 
 
 ## Interface update
 The app now uses a persistent desktop sidebar, a simplified tools-first homepage, larger readable typography, and a compact horizontal category navigation on mobile.
+
+
+## Contact and privacy updates (December 14, 2026)
+
+- QuickKit Support: quickkit.contact@gmail.com (used as the fallback contact address).
+- The Contact page and footer display a mailto link for support and privacy requests.
+- Image and PDF upload tools display a browser-processing privacy notice.
+- The Privacy Policy now describes the intended local file-processing behavior and identifies Netlify hosting. Review this policy again before enabling analytics or advertising, and ensure it matches the services actually enabled.
+- Set `NEXT_PUBLIC_CONTACT_EMAIL` and `NEXT_PUBLIC_SITE_URL` in the hosting provider if you want to override the built-in defaults.
